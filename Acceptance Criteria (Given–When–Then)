@@ -1,0 +1,50 @@
+1. Acceptance Criteria (Given–When–Then)
+Acceptance Criteria define the conditions that must be satisfied for a user story to be accepted.
+
+User Story 1: Student Login
+- Given: The student has a valid username and password.
+- When: The student enters login details and clicks Login.
+- Then: The system should allow the student to access the dashboard.
+User Story 2: Manage Attendance
+- Given: The teacher is logged into the system.
+- When: The teacher enters student attendance.
+- Then: The system should save the attendance records.
+User Story 3: View Results
+- Given: The student is logged into the system.
+- When: The student clicks on the Results option.
+- Then: The system should display the student's exam results.
+User Story 4: Manage Fees
+- Given: The accountant is logged into the system.
+- When: The accountant enters fee payment details.
+- Then: The system should save the payment records.
+User Story 5: View Notices
+- Given: The student is logged into the system.
+- When: The student opens the Notices section.
+- Then: The system should display all published notices.
+User Story 6: Upload Study Materials
+- Given: The teacher is logged into the system.
+- When: The teacher uploads study materials.
+- Then: The system should save and display the uploaded materials.
+2. Definition of Ready (DoR)
+Definition of Ready is a checklist that ensures a user story is ready for development.
+
+DoR Checklist:
+1. User story is clearly written.
+2. Requirements are properly defined.
+3. Acceptance criteria are mentioned.
+4. Required resources are available.
+5. Dependencies are identified.
+6. Story is estimated by the team.
+3. Definition of Done (DoD)
+Definition of Done is a checklist that ensures a user story is completely developed and tested.
+
+DoD Checklist:
+1. Coding is completed.
+2. Code is reviewed.
+3. Unit testing is completed.
+4. All errors are fixed.
+5. Acceptance criteria are satisfied.
+6. Documentation is completed.
+7. Changes are successfully merged.
+8. Final testing is completed.
+Result: Acceptance Criteria, Definition of Ready (DoR), and Definition of Done (DoD) are successfully prepared for the Smart College ERP System.
